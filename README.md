@@ -1,3 +1,3 @@
-Studying compsci and math -- yes I know what that implies, thanks
+CompSci Student at UU in the NL
 
-they/them, or whatever feels right, I'm not too picky ¯\\\_(ツ)_/¯
+any pronouns
